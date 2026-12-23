@@ -1,0 +1,118 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Afane et~al.(2026)Afane, Hariri, Ouyang, and Ho}]{afane2026}
+Afane, M.; Hariri, E.; Ouyang, D.; and Ho, D.~E. 2026.
+\newblock Benchmarking Legal {RAG}: The Promise and Limits of {AI} Statutory
+  Surveys.
+\newblock In \emph{Symposium on Computer Science and Law}.
+
+\bibitem[{Anonymous(2026)}]{mody2026}
+Anonymous. 2026.
+\newblock {CraniMem}: Cranial Inspired Gated and Bounded Memory for Agentic
+  Systems.
+\newblock In \emph{ICLR Workshop on Memory for LLM-Based Agentic Systems
+  (MemAgents)}.
+
+\bibitem[{Chhikara et~al.(2025)Chhikara, Khant, Aryan, Singh, and
+  Yadav}]{chhikara2025}
+Chhikara, P.; Khant, D.; Aryan, S.; Singh, T.; and Yadav, D. 2025.
+\newblock {Mem0}: Building Production-Ready {AI} Agents with Scalable Long-Term
+  Memory.
+\newblock In \emph{European Conference on Artificial Intelligence}, 2993--3000.
+
+\bibitem[{Johnson, Hashtroudi, and Lindsay(1993)}]{johnson1993}
+Johnson, M.~K.; Hashtroudi, S.; and Lindsay, D.~S. 1993.
+\newblock Source Monitoring.
+\newblock \emph{Psychological Bulletin}, 114(1): 3--28.
+
+\bibitem[{Joren et~al.(2025)Joren, Zhang, Ferng, Juan, Taly, and
+  Rashtchian}]{joren2025}
+Joren, H.; Zhang, J.; Ferng, C.-S.; Juan, D.-C.; Taly, A.; and Rashtchian, C.
+  2025.
+\newblock Sufficient Context: A New Lens on Retrieval Augmented Generation
+  Systems.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Lee et~al.(2025)Lee, Maharana, Pujara, Ren, and
+  Barbieri}]{lee2025realtalk}
+Lee, D.-H.; Maharana, A.; Pujara, J.; Ren, X.; and Barbieri, F. 2025.
+\newblock {REALTALK}: A 21-Day Real-World Dataset for Long-Term Conversation.
+\newblock arXiv:2502.13270.
+
+\bibitem[{Li et~al.(2026{\natexlab{a}})Li, Yang, Zhang, Cheng, Ping, Zhang,
+  Thomason, Ma, Zhao, and Bogdan}]{li2026qemem}
+Li, S.; Yang, W.; Zhang, P.; Cheng, A.; Ping, H.; Zhang, X.; Thomason, J.; Ma,
+  X.; Zhao, Y.; and Bogdan, P. 2026{\natexlab{a}}.
+\newblock From Relevant Memories to Sufficient Evidence: Rethinking Memory
+  Utilization in {LLM} Agents.
+\newblock arXiv:2610.22668.
+
+\bibitem[{Li et~al.(2026{\natexlab{b}})Li, He, Zhang, and Gong}]{li2026evimem}
+Li, Y.; He, Y.; Zhang, Z.; and Gong, D. 2026{\natexlab{b}}.
+\newblock {EviMem}: Evidence-Gap-Driven Iterative Retrieval for Long-Term
+  Conversational Memory.
+\newblock arXiv:2604.27695.
+
+\bibitem[{Li et~al.(2026{\natexlab{c}})Li, Li, Xu, Li, Zeng, Yao, Lin, Li, Bi,
+  and Han}]{li2026bfr}
+Li, Y.; Li, S.; Xu, Z.; Li, J.; Zeng, P.; Yao, S.; Lin, C.; Li, G.; Bi, R.; and
+  Han, M. 2026{\natexlab{c}}.
+\newblock Relevance Is Not Sufficiency: What Actually Closes the Evidence Gap
+  in Long-Term Memory {QA}.
+\newblock arXiv:2610.09348.
+
+\bibitem[{Maharana et~al.(2024)Maharana, Lee, Tulyakov, Bansal, Barbieri, and
+  Fang}]{maharana2024locomo}
+Maharana, A.; Lee, D.-H.; Tulyakov, S.; Bansal, M.; Barbieri, F.; and Fang, Y.
+  2024.
+\newblock Evaluating Very Long-Term Conversational Memory of {LLM} Agents.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association
+  for Computational Linguistics}, 13851--13870.
+
+\bibitem[{Nelson and Narens(1990)}]{nelson1990}
+Nelson, T.~O.; and Narens, L. 1990.
+\newblock Metamemory: A Theoretical Framework and New Findings.
+\newblock In \emph{Psychology of Learning and Motivation}, volume~26, 125--173.
+  Academic Press.
+
+\bibitem[{Packer et~al.(2023)Packer, Wooders, Lin, Fang, Patil, Stoica, and
+  Gonzalez}]{packer2023}
+Packer, C.; Wooders, S.; Lin, K.; Fang, V.; Patil, S.~G.; Stoica, I.; and
+  Gonzalez, J.~E. 2023.
+\newblock {MemGPT}: Towards {LLMs} as Operating Systems.
+\newblock arXiv:2310.08560.
+
+\bibitem[{Rasmussen et~al.(2025)Rasmussen, Paliychuk, Beauvais, Ryan, and
+  Chalef}]{rasmussen2025}
+Rasmussen, P.; Paliychuk, P.; Beauvais, T.; Ryan, J.; and Chalef, D. 2025.
+\newblock {Zep}: A Temporal Knowledge Graph Architecture for Agent Memory.
+\newblock arXiv:2501.13956.
+
+\bibitem[{Taguchi, Maekawa, and Bhutani(2025)}]{taguchi2025}
+Taguchi, C.; Maekawa, S.; and Bhutani, N. 2025.
+\newblock Efficient Context Selection for Long-Context {QA}: No Tuning, No
+  Iteration, Just Adaptive-$k$.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing}, 20105--20130.
+
+\bibitem[{Wu et~al.(2025)Wu, Wang, Yu, Zhang, Chang, and
+  Yu}]{wu2025longmemeval}
+Wu, D.; Wang, H.; Yu, W.; Zhang, Y.; Chang, K.-W.; and Yu, D. 2025.
+\newblock {LongMemEval}: Benchmarking Chat Assistants on Long-Term Interactive
+  Memory.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Xu et~al.(2025)Xu, Liang, Mei, Gao, Tan, and Zhang}]{xu2025}
+Xu, W.; Liang, Z.; Mei, K.; Gao, H.; Tan, J.; and Zhang, Y. 2025.
+\newblock {A-Mem}: Agentic Memory for {LLM} Agents.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~38.
+
+\bibitem[{Zhang and Sun(2026)}]{zhang2026}
+Zhang, X.; and Sun, W. 2026.
+\newblock Knowing When the Evidence Is Enough: Requirement-Directed Search with
+  Horn-Closure Certificates.
+\newblock arXiv:2610.34684.
+
+\end{thebibliography}
