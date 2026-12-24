@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.21)  23 DEC 2026 09:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.21)  23 DEC 2026 21:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -369,33 +369,33 @@ File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
 LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
 (Font)              scaled to size 10.0pt on input line 194.
 
-(./AnonymousSubmission2027.bbl
+(./AnonymousSubmission2027.bbl [2{c:/texlive/2026/texmf-dist/fonts/enc/dvips/te
+x-gyre/q-ts1.enc}]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 95.
-) [2{c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}] (./Anonymo
-usSubmission2027.aux)
+(Font)              <5> on input line 157.
+) [3] (./AnonymousSubmission2027.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 7674 strings out of 466867
- 124290 string characters out of 5405229
- 563990 words of memory out of 5000000
- 37140 multiletter control sequences out of 15000+600000
+ 7710 strings out of 466867
+ 125169 string characters out of 5405229
+ 567656 words of memory out of 5000000
+ 37176 multiletter control sequences out of 15000+600000
  653483 words of font info for 53 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,7n,117p,989b,264s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 89i,7n,117p,1802b,264s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/tex
 live/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texm
 f-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type
 1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/zt
 mri.pfb>
-Output written on AnonymousSubmission2027.pdf (2 pages, 130909 bytes).
+Output written on AnonymousSubmission2027.pdf (3 pages, 136887 bytes).
 PDF statistics:
- 38 PDF objects out of 1000 (max. 8388607)
- 23 compressed objects within 1 object stream
+ 41 PDF objects out of 1000 (max. 8388607)
+ 25 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
